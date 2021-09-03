@@ -77,7 +77,7 @@
 * [Click here for Code to ICE-1](https://github.com/jayaprakashreddy007/NLP/blob/main/ICE-1/ICE-1.py)
 * Results from code execution:
 
-![](https://github.com/jayaprakashreddy007/NLP/blob/main/ICE-1.png)
+![](https://github.com/jayaprakashreddy007/NLP/blob/main/ICE-1/ICE-1.png)
 
 ## Questions
 ### 1. Why we use stopwords? Why stopwords are not necessary for NLP frequency distribution?
